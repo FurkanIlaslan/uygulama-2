@@ -1,0 +1,58 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: darkred;
+}
+
+.kapsayici{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.kucuk-kutu , .buyuk-kutu{
+    border: 1px solid black;
+    border-radius: 50%;
+}
+
+.kucuk-kutu{
+    width: 300px;
+    height: 300px;
+    cursor: pointer;
+}
+
+.kucuk-kutu img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+
+.buyuk-kutu{
+    width: 400px;
+    height: 400px;
+    overflow: hidden;
+}
+
+.buyuk-kutu img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    transition: 0.5s all;
+}
+
+.buyuk-kutu img:hover{
+    transform: scale(1.2) rotate(365deg);
+}
+
+.yazar{
+    position: absolute;
+    bottom: 0;
+    right: 20px;
+    letter-spacing: 5px;
+    font-size: 24px;
+    font-weight: bold;
+    color: red;
+}
